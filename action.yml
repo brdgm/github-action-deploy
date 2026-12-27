@@ -43,7 +43,7 @@ runs:
         node-version: lts/*
         cache: npm
 
-    - run: npm ci
+    - run: npm ci --ignore-scripts
       shell: bash
 
     - run: npm run lint
