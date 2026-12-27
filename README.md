@@ -3,6 +3,8 @@ github-action-deploy
 
 Composite GitHub Action to deploy a brdgm.me application.
 
+Dependency installation uses `npm ci --ignore-scripts`; the project must build without install lifecycle scripts.
+
 Usage example:
 
 ```yaml
